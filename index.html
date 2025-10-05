@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title>Home page</title>
+
+  <script src="https://kit.fontawesome.com/47101d2035.js" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+    integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+
+  <style>
+    .center {
+      position: absolute;
+      text-align: center;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: rgb(230, 239, 245);
+    }
+  </style>
+</head>
+
+
+<body class="center">
+
+  <h1 style="color:rgb(44, 44, 90); font-weight: 700;">
+    <i class="fas fa-ship"></i> STRESS ANALYZER
+  </h1>
+
+  <form action="result">
+    {% csrf_token %}
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 1" required type="text" name='mean_1_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 2" required type="text" name='mean_2_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 3" required type="text" name='mean_3_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 4" required type="text" name='mean_4_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 5" type="text" required name='mean_d_0_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 6" required type="text" name='mean_d_1_a'>
+    </div>
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 7" required type="text" name='mean_d_2_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 8" required type="text" name='mean_d_3_a'>
+    </div>
+
+
+    <div class="form-group">
+      <input class="form-control" placeholder="EEG VALUE 9" required type="text" name='mean_d_4_a'>
+    </div>
+
+
+    <input class="btn btn-primary btn-lg btn-block" type="submit" value='Predict'>
+
+  </form>
+</body>
+
+</html>
